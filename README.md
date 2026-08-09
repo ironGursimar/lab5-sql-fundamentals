@@ -113,16 +113,6 @@ WHERE Country = 'Canada';
 - `FROM Customer` selects the Customer table.
 - `WHERE Country = 'Canada'` filters the results to customers from Canada.
 
-## Output
-
-The query returns the first name, last name, email, and country of Canadian customers.
-
-Example format:
-
-```text
-FirstName|LastName|Email|Country
-...
-```
 
 ---
 
