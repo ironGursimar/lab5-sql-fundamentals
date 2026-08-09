@@ -149,15 +149,6 @@ LIMIT 10;
 - `ORDER BY UnitPrice DESC` sorts tracks from highest price to lowest price.
 - `LIMIT 10` returns only the top 10 tracks.
 
-## Output
-
-The output contains the track name, composer, and unit price.
-
-```text
-Name|Composer|UnitPrice
-...
-```
-
 ---
 
 # Query 3 - Revenue per Country
@@ -202,12 +193,6 @@ GROUP BY c.Country
 
 `ORDER BY TotalRevenue DESC` displays the countries from highest revenue to lowest revenue.
 
-## Output
-
-```text
-Country|TotalRevenue
-...
-```
 
 ---
 
@@ -256,23 +241,6 @@ GROUP BY t.TrackId, t.Name
 `ORDER BY TotalSold DESC` sorts the tracks from highest sales to lowest sales.
 
 `LIMIT 10` returns the 10 best-selling tracks.
-
-## Output
-
-The query returned:
-
-```text
-Balls to the Wall|2
-Inject The Venom|2
-Snowballed|2
-Overdose|2
-Deuces Are Wild|2
-Not The Doctor|2
-Por Causa De Você|2
-Welcome Home (Sanitarium)|2
-Snowblind|2
-Cornucopia|2
-```
 
 ---
 
@@ -326,24 +294,6 @@ WHERE InvoiceDate >= '2021-01-01'
 `GROUP BY Month` groups invoices belonging to the same month.
 
 `ORDER BY Month` displays the months chronologically.
-
-## Output
-
-```text
-Month|MonthlyRevenue
-2021-01|...
-2021-02|...
-2021-03|...
-2021-04|...
-2021-05|...
-2021-06|...
-2021-07|...
-2021-08|...
-2021-09|...
-2021-10|...
-2021-11|...
-2021-12|...
-```
 
 ---
 
